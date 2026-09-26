@@ -33,6 +33,7 @@ return {
 				lua = { "stylua" },
 				c = { "uncrustify" },
 				cpp = { "uncrustify" },
+				go = { "gofmt" },
 			},
 			formatters = {
 				uncrustify = {
